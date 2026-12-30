@@ -3,18 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Niharika Bhaskar — Software Engineer</title>
-    <meta name="description" content="Niharika Bhaskar — Software Engineer building reliable systems at scale. UCSD CS grad, Google & Salesforce alum.">
+    <title>Niharika Bhaskar — Infrastructure & Observability Engineer</title>
+    <meta name="description" content="Niharika Bhaskar — Infrastructure & Observability Engineer at Salesforce. Building distributed monitoring systems and government cloud platforms. M.S. CS (AI/ML) & Economics from UCSD.">
 
     <!-- Open Graph (LinkedIn, Twitter, iMessage link previews) -->
-    <meta property="og:title" content="Niharika Bhaskar — Software Engineer">
-    <meta property="og:description" content="Software Engineer at Salesforce. UCSD CS grad (M.S. + B.S.), Google alum, published researcher, and community builder.">
+    <meta property="og:title" content="Niharika Bhaskar — Infrastructure & Observability Engineer">
+    <meta property="og:description" content="Infrastructure & Observability Engineer at Salesforce. UCSD CS grad (M.S. + B.S.), Google alum, published researcher, and community builder.">
     <meta property="og:image" content="https://nihabhaskar.github.io/headshot.jpg">
     <meta property="og:url" content="https://nihabhaskar.github.io">
     <meta property="og:type" content="website">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Niharika Bhaskar — Software Engineer">
-    <meta name="twitter:description" content="Software Engineer at Salesforce. UCSD CS grad, Google alum, published researcher.">
+    <meta name="twitter:title" content="Niharika Bhaskar — Infrastructure & Observability Engineer">
+    <meta name="twitter:description" content="Infrastructure & Observability Engineer at Salesforce. UCSD CS grad, Google alum, published researcher.">
     <meta name="twitter:image" content="https://nihabhaskar.github.io/headshot.jpg">
 
     <!-- Structured data for Google -->
@@ -23,7 +23,7 @@
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Niharika Bhaskar",
-        "jobTitle": "Software Engineer",
+        "jobTitle": "Infrastructure & Observability Engineer",
         "worksFor": {"@type": "Organization", "name": "Salesforce"},
         "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of California, San Diego"},
         "url": "https://nihabhaskar.github.io",
@@ -48,6 +48,7 @@
                 <li><a href="#about">About</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#writing">Writing & Talks</a></li>
                 <li><a href="#community">Community</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
@@ -58,8 +59,8 @@
         <div class="hero-overlay"></div>
         <div class="hero-content">
             <h1 class="hero-name">Niharika Bhaskar</h1>
-            <p class="hero-title">Software Engineer</p>
-            <p class="hero-tagline">Building reliable systems at scale. Passionate about community, research, and the outdoors.</p>
+            <p class="hero-title">Infrastructure & Observability Engineer</p>
+            <p class="hero-tagline">Building distributed monitoring systems and government cloud platforms at scale. M.S. in CS (AI/ML) with a minor in Economics from UC San Diego.</p>
             <div class="hero-links">
                 <a href="#about" class="btn btn-primary">Learn More</a>
                 <a href="#contact" class="btn btn-secondary">Get in Touch</a>
@@ -80,8 +81,8 @@
                     <img src="headshot.jpg" alt="Niharika Bhaskar" class="headshot">
                 </div>
                 <div class="about-text">
-                    <p>Hi! I'm Niharika — a software engineer at Salesforce working on large-scale distributed monitoring systems. I hold an M.S. and B.S. in Computer Science from UC San Diego, with a minor in Economics.</p>
-                    <p>I've interned at Google (twice!), published research at ACM SIGCSE, and co-founded a non-profit that taught coding to 800+ students. I care deeply about building technology that's reliable, equitable, and impactful.</p>
+                    <p>Hi! I'm Niharika — an infrastructure and observability engineer at Salesforce working on large-scale distributed monitoring and FIPS-compliant government cloud systems. I hold an M.S. in Computer Science (AI/ML) and a B.S. in CS with a minor in Economics from UC San Diego.</p>
+                    <p>Across industry and research, from two internships at Google, to measurement work at CAIDA, to publishing first-author research at ACM SIGCSE, I've been drawn to understanding how complex technical systems can be measured, audited, and explained clearly to the people who rely on them. I co-founded a non-profit that taught coding to 800+ students, and I care deeply about building technology that's reliable, equitable, and impactful.</p>
                     <p>When I'm not writing code, you'll find me:</p>
                     <div class="hobbies">
                         <span class="hobby-pill">Rollerblading</span>
@@ -111,9 +112,9 @@
                             <span class="timeline-date">Aug 2023 — Present</span>
                         </div>
                         <ul class="timeline-details">
-                            <li>Led the launch of a FIPS-compliant government-cloud platform, re-architecting core services for cryptographic standards across isolated environments.</li>
-                            <li>Reduced global query latency by 10% for a monitoring system supporting 450K+ monthly queries by designing a distributed RDS schema with managed Redis ingestion.</li>
-                            <li>Restored global service continuity during a critical AWS EKS outage by leading a 10-hour remediation bridge with AWS engineers.</li>
+                            <li>Led the launch of a FIPS-compliant government-cloud platform, re-architecting core services for cryptographic compliance and auditability across isolated environments.</li>
+                            <li>Reduced global query latency by 10% for an observability system supporting 450K+ monthly queries — designed a distributed RDS schema with managed Redis ingestion for system telemetry and reliability pipelines.</li>
+                            <li>Restored global service continuity during a critical AWS EKS outage by leading a 10-hour cross-organization remediation bridge with AWS engineers — coordinating incident response across multiple teams under pressure.</li>
                             <li>Won 1st Place in a platform-wide engineering hackathon — automated 16-step manual failover into a single intervention.</li>
                         </ul>
                     </div>
@@ -284,35 +285,66 @@
                 <div class="project-card">
                     <div class="project-icon">&#128300;</div>
                     <h3>Violence Incitement Detection</h3>
-                    <p>NLP research fine-tuning BERT on 75K+ posts from fringe communities. Published comparative framework analyzing human vs. model interpretation.</p>
+                    <p>NLP research fine-tuning BERT on 75K+ posts from fringe communities. Built a comparative framework analyzing human vs. model interpretation of violent intent.</p>
                     <div class="project-tags">
                         <span>PyTorch</span><span>BERT</span><span>NLP</span>
                     </div>
                 </div>
-                <div class="project-card">
-                    <div class="project-icon">&#127760;</div>
-                    <h3>Granite — Senior Citizen Platform</h3>
-                    <p>Open-source app helping seniors connect during the pandemic through tutorials and forums. Built at Google STEP.</p>
-                    <div class="project-tags">
-                        <span>Java</span><span>Google App Engine</span><span>OAuth 2.0</span>
-                    </div>
-                </div>
                 <a href="https://www.caida.org/catalog/media/2020_investigation_theft_afrinic_ipv4_esrp/investigation_theft_afrinic_ipv4_esrp.pdf" target="_blank" class="project-card project-card-link">
                     <div class="project-icon">&#128208;</div>
-                    <h3>AFRINIC IP Address Analysis</h3>
-                    <p>Analyzed shifts of IPv4 addresses away from Africa to identify potential misappropriation of unused address blocks.</p>
+                    <h3>AFRINIC IPv4 Address Analysis</h3>
+                    <p>Analyzed shifts of IPv4 addresses away from Africa to identify potential misappropriation of unused address blocks. Research conducted with KC Claffy at CAIDA.</p>
                     <div class="project-tags">
                         <span>Python</span><span>Pandas</span><span>Jupyter</span>
                     </div>
                 </a>
-                <a href="https://github.com/nihabhaskar/Almounds" target="_blank" class="project-card project-card-link">
-                    <div class="project-icon">&#127793;</div>
-                    <h3>Almounds</h3>
-                    <p>iOS app built for the Central California Almond Growers Association to optimize resources and organize daily operations for the company.</p>
-                    <div class="project-tags">
-                        <span>iOS</span><span>Swift</span><span>Mobile</span>
+            </div>
+            <details class="archive-toggle">
+                <summary>Earlier Projects</summary>
+                <div class="projects-grid" style="margin-top: 24px;">
+                    <div class="project-card">
+                        <div class="project-icon">&#127760;</div>
+                        <h3>Granite — Senior Citizen Platform</h3>
+                        <p>Open-source app helping seniors connect during the pandemic through tutorials and forums. Built at Google STEP.</p>
+                        <div class="project-tags">
+                            <span>Java</span><span>Google App Engine</span><span>OAuth 2.0</span>
+                        </div>
                     </div>
+                    <a href="https://github.com/nihabhaskar/Almounds" target="_blank" class="project-card project-card-link">
+                        <div class="project-icon">&#127793;</div>
+                        <h3>Almounds</h3>
+                        <p>iOS app built for the Central California Almond Growers Association to optimize resources and organize daily operations for the company.</p>
+                        <div class="project-tags">
+                            <span>iOS</span><span>Swift</span><span>Mobile</span>
+                        </div>
+                    </a>
+                </div>
+            </details>
+        </div>
+    </section>
+
+    <section class="writing" id="writing">
+        <div class="container">
+            <h2 class="section-title">Writing & Talks</h2>
+            <div class="writing-list">
+                <a href="https://dl.acm.org/doi/10.1145/3626252.3630964" target="_blank" class="writing-item">
+                    <div class="writing-type">Publication</div>
+                    <h3>CSE PACE: A Peer-Led Advising and Community Experience for Undergraduates</h3>
+                    <p class="writing-venue">ACM SIGCSE 2024 &mdash; First Author</p>
+                    <p class="writing-desc">Peer-led mentorship program design and evaluation, measuring retention and community impact at scale within a CS department.</p>
                 </a>
+                <a href="https://sigcse2024.sigcse.org/profile/niharikabhaskar" target="_blank" class="writing-item">
+                    <div class="writing-type">Conference</div>
+                    <h3>SIGCSE 2024 Presentation</h3>
+                    <p class="writing-venue">ACM SIGCSE Technical Symposium 2024</p>
+                    <p class="writing-desc">Presented research findings on peer-led mentorship structures and their impact on undergraduate CS retention.</p>
+                </a>
+                <div class="writing-item">
+                    <div class="writing-type">Poster</div>
+                    <h3>AFRINIC IPv4 Address Block Analysis</h3>
+                    <p class="writing-venue">CAIDA / UCSD ERSP Virtual Poster Presentation, 2020</p>
+                    <p class="writing-desc">Presented findings on potential misappropriation of IPv4 address blocks allocated to the African region.</p>
+                </div>
             </div>
         </div>
     </section>
@@ -333,7 +365,7 @@
                 </div>
                 <div class="community-card">
                     <h3><a href="https://csepace.ucsd.edu/" target="_blank" class="community-link">CSE PACE Mentorship Program</a></h3>
-                    <p class="community-role">Program Creator &bull; Published ACM SIGCSE 2024</p>
+                    <p class="community-role">Program Creator &bull; <a href="https://dl.acm.org/doi/10.1145/3626252.3630964" target="_blank" class="community-link">Published ACM SIGCSE 2024</a></p>
                     <p>Launched a peer-led mentorship program and engineered curricular structures to scale departmental retention. First-author publication on the results.</p>
                 </div>
             </div>

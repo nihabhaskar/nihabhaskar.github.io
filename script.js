@@ -1,6 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
     const elements = document.querySelectorAll(
-        '.timeline-item, .project-card, .community-card, .about-grid, .edu-card, .award-item'
+        '.timeline-item, .project-card, .community-card, .about-grid, .edu-card, .award-item, .writing-item'
     );
 
     elements.forEach(el => el.classList.add('fade-in'));

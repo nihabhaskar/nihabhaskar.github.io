@@ -495,6 +495,113 @@ section {
     background: transparent;
 }
 
+/* ARCHIVE TOGGLE */
+.archive-toggle {
+    margin-top: 32px;
+}
+
+.archive-toggle summary {
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--color-primary);
+    padding: 12px 0;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.2s;
+}
+
+.archive-toggle summary::-webkit-details-marker {
+    display: none;
+}
+
+.archive-toggle summary::before {
+    content: '+';
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: rgba(99, 102, 241, 0.1);
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--color-primary);
+    transition: transform 0.2s;
+}
+
+.archive-toggle[open] summary::before {
+    content: '\2212';
+}
+
+.archive-toggle summary:hover {
+    color: var(--color-primary-dark);
+}
+
+/* WRITING & TALKS */
+.writing {
+    background: var(--color-bg-alt);
+}
+
+.writing-list {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.writing-item {
+    background: white;
+    border-radius: 12px;
+    padding: 28px;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+a.writing-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.writing-type {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    background: rgba(99, 102, 241, 0.1);
+    color: var(--color-primary-dark);
+    margin-bottom: 12px;
+}
+
+.writing-item h3 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.writing-venue {
+    color: var(--color-primary);
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.writing-desc {
+    color: var(--color-text-light);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
 /* COMMUNITY */
 .community {
     background: var(--color-bg-dark);
